@@ -10,45 +10,39 @@ import { NavLink } from 'react-router-dom'
 // ═══════════════════════════════════════
 const crewImages = [
   {
-    src: '/profile/crew_1.png',
+    src: '/profile/crew_2.png',
     alt: 'BARA crew 1',
     name: 'CREW MEMBER 1',
-    desc: 'Performance Artist / Director',
-  },
-  {
-    src: '/profile/crew_2.png',
-    alt: 'BARA crew 2',
-    name: 'CREW MEMBER 2',
-    desc: 'Main Dancer / Choreographer',
+    desc: 'C.E.O / B-boy',
   },
   {
     src: '/profile/crew_3.png',
-    alt: 'BARA crew 3',
-    name: 'CREW MEMBER 3',
+    alt: 'BARA crew 2',
+    name: 'CREW MEMBER 2',
     desc: 'Visual Artist / Designer',
   },
   {
     src: '/profile/crew_4.png',
+    alt: 'BARA crew 3',
+    name: 'CREW MEMBER 3',
+    desc: 'Performance Artist',
+  },
+  {
+    src: '/profile/crew_5.png',
     alt: 'BARA crew 4',
     name: 'CREW MEMBER 4',
     desc: 'Performance Artist',
   },
   {
-    src: '/profile/crew_5.png',
+    src: '/profile/crew_6.png',
     alt: 'BARA crew 5',
     name: 'CREW MEMBER 5',
     desc: 'Performance Artist',
   },
   {
-    src: '/profile/crew_6.png',
+    src: '/profile/crew_7.png',
     alt: 'BARA crew 6',
     name: 'CREW MEMBER 6',
-    desc: 'Performance Artist',
-  },
-  {
-    src: '/profile/crew_7.png',
-    alt: 'BARA crew 7',
-    name: 'CREW MEMBER 7',
     desc: 'Performance Artist',
   },
 ]
