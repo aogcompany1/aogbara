@@ -8,11 +8,12 @@ export default function Contact() {
       <div className="b-contact-grid">
         <article>
           <span>Email</span>
-          <p>hello@teambara.com</p>
+          <p><a href="mailto:ops@aogcompany.co.kr">ops@aogcompany.co.kr</a></p>
         </article>
         <article>
           <span>Phone</span>
-          <p>02-1234-5678</p>
+          <p><a href="tel:02-6951-3636">02-6951-3636</a></p>
+          <p><a href="tel:010-3223-3632">010-3223-3632</a></p>
         </article>
         <article>
           <span>Studio</span>
