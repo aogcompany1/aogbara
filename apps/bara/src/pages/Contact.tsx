@@ -12,12 +12,11 @@ export default function Contact() {
         </article>
         <article>
           <span>Phone</span>
-          <p><a href="tel:02-6951-3636">02-6951-3636</a></p>
           <p><a href="tel:010-3223-3632">010-3223-3632</a></p>
         </article>
         <article>
           <span>Studio</span>
-          <p>서울시 마포구 합정로 00길 18</p>
+          <p>서울시 마포구 홍익로 3-11 지층</p>
         </article>
       </div>
     </div>
