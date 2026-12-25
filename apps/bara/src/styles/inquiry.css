@@ -1,0 +1,242 @@
+/* ═══════════════════
+   INQUIRY (행사 문의)
+   ═══════════════════ */
+
+.b-inquiry__title {
+  margin: 0;
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 200;
+  line-height: 1.25;
+  color: var(--b-cream);
+}
+
+.b-inquiry__lead {
+  margin: 20px 0 0;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--b-sub);
+}
+
+.b-inquiry__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+
+.b-inquiry__ways {
+  display: grid;
+  gap: 1px;
+  background: var(--b-line);
+}
+
+.b-inquiry__ways > div {
+  background: var(--b-bg);
+  padding: 24px 0;
+}
+
+.b-inquiry__ways span {
+  display: block;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--b-gold);
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.b-inquiry__ways p { margin: 0; font-size: 15px; overflow-wrap: anywhere; }
+.b-inquiry__ways a { color: inherit; text-decoration: none; }
+.b-inquiry__ways a:hover { color: var(--b-gold); }
+
+.b-inquiry__form {
+  display: grid;
+  gap: 22px;
+  padding: clamp(20px, 3vw, 36px);
+  background: var(--b-surface);
+  border: 1px solid var(--b-line);
+}
+
+.b-iq-field {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--b-cream);
+}
+
+.b-iq-field legend { padding: 0; margin-bottom: 10px; }
+.b-iq-field small { margin-left: 6px; font-weight: 400; color: var(--b-sub); }
+.b-iq-field em { margin-left: 4px; font-style: normal; font-size: 11px; color: var(--b-gold); }
+
+.b-iq-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.b-iq-input {
+  width: 100%;
+  min-height: 46px;
+  padding: 12px 14px;
+  font: inherit;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: 0;
+  color: var(--b-text);
+  background: var(--b-bg);
+  border: 1px solid rgba(201, 169, 110, 0.22);
+  border-radius: 2px;
+  color-scheme: dark;
+  resize: vertical;
+}
+
+.b-iq-input::placeholder { color: rgba(154, 146, 133, 0.7); }
+
+.b-iq-input:focus,
+.b-iq-chip input:focus-visible + span,
+.b-iq-submit:focus-visible {
+  outline: 2px solid var(--b-gold);
+  outline-offset: 2px;
+}
+
+.b-iq-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.b-iq-chip { position: relative; cursor: pointer; }
+
+.b-iq-chip input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+.b-iq-chip span {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--b-sub);
+  border: 1px solid rgba(201, 169, 110, 0.22);
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.b-iq-chip input:checked + span {
+  color: var(--b-bg);
+  background: var(--b-gold);
+  border-color: var(--b-gold);
+  font-weight: 600;
+}
+
+.b-iq-submit {
+  justify-self: start;
+  min-height: 50px;
+  padding: 14px 40px;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: var(--b-bg);
+  background: var(--b-gold);
+  border: 0;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.b-iq-submit:hover { background: var(--b-cream); }
+.b-iq-submit:disabled { opacity: 0.6; cursor: default; }
+
+.b-iq-note {
+  margin: 0;
+  min-height: 1.5em;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--b-gold);
+}
+
+/* 메뉴의 행사 문의 버튼 */
+.b-nav__link.b-nav__cta {
+  color: var(--b-bg);
+  background: var(--b-gold);
+  padding: 8px 16px;
+  border-radius: 2px;
+}
+
+.b-nav__link.b-nav__cta::after { display: none; }
+.b-nav__link.b-nav__cta:hover,
+.b-nav__link.b-nav__cta.active { color: var(--b-bg); background: var(--b-cream); }
+
+.b-drawer__link.b-drawer__cta {
+  margin-top: 20px;
+  padding: 14px 16px;
+  text-align: center;
+  color: var(--b-bg);
+  background: var(--b-gold);
+  border-bottom: 0;
+}
+
+.b-drawer__link.b-drawer__cta.active,
+.b-drawer__link.b-drawer__cta:hover { color: var(--b-bg); }
+
+/* 휴대폰에서 메뉴를 안 열어도 보이는 문의 버튼 */
+.b-burger-cta {
+  display: none;
+  margin-left: auto;
+  margin-right: 12px;
+  padding: 8px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  color: var(--b-bg);
+  background: var(--b-gold);
+  border-radius: 2px;
+}
+
+/* 첫 화면·끝 배너 버튼 */
+.b-end-banner__cta { margin-top: 36px; }
+
+@media (max-width: 900px) {
+  .b-inquiry__grid { grid-template-columns: minmax(0, 1fr); }
+  .b-inquiry__ways { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .b-inquiry__ways > div { padding: 18px 12px 18px 0; }
+}
+
+@media (max-width: 768px) {
+  .b-burger-cta { display: inline-flex; align-items: center; min-height: 36px; }
+}
+
+@media (max-width: 560px) {
+  .b-iq-row { grid-template-columns: minmax(0, 1fr); }
+  .b-inquiry__ways { grid-template-columns: minmax(0, 1fr); }
+  .b-inquiry__ways > div { padding: 14px 0; }
+  .b-iq-submit { justify-self: stretch; }
+}
+
+.b-contact-cta {
+  margin-top: 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 28px 32px;
+  border: 1px solid var(--b-line);
+  background: var(--b-surface);
+}
+
+.b-contact-cta p { margin: 0; font-size: 15px; color: var(--b-cream); }
