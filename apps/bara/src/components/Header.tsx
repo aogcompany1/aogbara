@@ -30,7 +30,15 @@ export default function Header() {
               {item.label}
             </NavLink>
           ))}
+          <NavLink
+            to="/inquiry"
+            className={({ isActive }) => `b-nav__link b-nav__cta ${isActive ? 'active' : ''}`}
+          >
+            행사 문의
+          </NavLink>
         </nav>
+
+        <NavLink to="/inquiry" className="b-burger-cta">행사 문의</NavLink>
 
         <button
           className="b-burger"
@@ -60,6 +68,13 @@ export default function Header() {
               {item.label}
             </NavLink>
           ))}
+          <NavLink
+            to="/inquiry"
+            className={({ isActive }) => `b-drawer__link b-drawer__cta ${isActive ? 'active' : ''}`}
+            onClick={() => setMenuOpen(false)}
+          >
+            행사 문의
+          </NavLink>
         </nav>
       </div>
     </>

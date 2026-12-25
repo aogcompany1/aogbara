@@ -1,3 +1,5 @@
+import { NavLink } from 'react-router-dom'
+
 export default function Contact() {
   return (
     <div className="b-page">
@@ -18,6 +20,10 @@ export default function Contact() {
           <span>Studio</span>
           <p>서울시 마포구 홍익로 3-11 지층</p>
         </article>
+      </div>
+      <div className="b-contact-cta">
+        <p>공연·행사 섭외는 문의 양식으로 남겨 주시면 빠르게 답드려요.</p>
+        <NavLink to="/inquiry" className="b-yt-banner__btn">행사 문의하기 →</NavLink>
       </div>
     </div>
   )
