@@ -83,6 +83,7 @@ export default function Home() {
           <p className="b-hero__label">B.A.R.A</p>
           <h1>Born Again as<br />Remarkable Art</h1>
           <p className="b-hero__sub">"특별한 예술로 다시 태어나다"</p>
+          <NavLink to="/inquiry" className="b-hero__cta">행사 문의하기</NavLink>
         </div>
         <div className="b-hero__fade" />
       </section>
@@ -191,6 +192,9 @@ export default function Home() {
           고민은 공연만 늦출 뿐!<br />
           <strong>최고의 퍼포먼스 공연으로 보답하겠습니다.</strong>
         </p>
+        <div className="b-end-banner__cta">
+          <NavLink to="/inquiry" className="b-yt-banner__btn">행사 문의하기 →</NavLink>
+        </div>
       </section>
 
       {/* ═══ FOOTER ═══ */}
