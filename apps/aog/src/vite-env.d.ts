@@ -24,3 +24,13 @@ declare module '*.svg' {
     const src: string
     export default src
 }
+
+declare module '*.html?raw' {
+    const content: string
+    export default content
+}
+
+declare module './newhome-init.js' {
+    const init: () => void
+    export default init
+}
