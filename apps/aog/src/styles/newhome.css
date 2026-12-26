@@ -463,6 +463,22 @@ label.chip input:focus-visible+span{outline:1px solid var(--gold);outline-offset
   .phf{padding:4px 16px 12px}
 }
 
+/* 글 줄바꿈 다듬기 */
+h1,h2,h3,.hero .en2{text-wrap:balance}
+p,li,small,figcaption,dd,strong,.lead{text-wrap:pretty}
+/* 화면마다 글자 크기·줄 간격 */
+h2{font-size:clamp(24px,calc(16px + 2.2vw),38px)}
+.lead{font-size:clamp(16px,calc(10px + .8vw),18px);max-width:34em}
+.crew .lead{line-height:1.6}
+.keys b{line-height:1.45}
+.crew .sub2{line-height:1.4}
+@media(min-width:621px) and (max-width:900px){
+  .st{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:24px}
+  .st div{padding:20px 0}
+  .pillars p,.st p{font-size:15px;line-height:1.65}
+}
+@media(max-width:620px){.lead{line-height:1.7}}
+
 /* bara */
 .bara{position:relative;overflow:hidden;padding-block:clamp(64px,8vw,110px)}
 .bara>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.28}

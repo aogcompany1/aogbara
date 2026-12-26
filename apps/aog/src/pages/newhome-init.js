@@ -213,6 +213,15 @@ export default function init(){
         ['수원컨벤션센터','행사 경호',[]],
         ['이천 시몬스 테라스','행사 경호',[]]]]]
   };
+  /* 마지막 줄에 한 단어만 남지 않게: 끝 두 낱말을 붙임 */
+  const NW='p,h2,h3,li,small,strong,figcaption,dd,.pcard small,.pnames p';
+  const noWidow=root=>root.querySelectorAll(NW).forEach(el=>{
+    if(el.closest('header,nav,.mq,.brands,.bar,.mnav,.yrs,dialog')||el.dataset.nw)return;
+    const t=el.textContent.trim();if(t.length<14||t.split(/\s+/).length<3)return;
+    const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT);let n,last=null;while(n=w.nextNode())if(n.textContent.trim())last=n;
+    if(!last)return;const v=last.textContent.replace(/\s+$/,''),i=v.lastIndexOf(' ');
+    if(i>0&&v.length-i<=12){last.textContent=v.slice(0,i)+'\u00a0'+v.slice(i+1)+last.textContent.slice(v.length);el.dataset.nw=1}
+  });
   const years=Object.keys(W).sort((a,b)=>b-a);
   const MORE=6;
   const cnt=y=>W[y].reduce((n,g)=>n+g[1].length,0);
@@ -222,6 +231,7 @@ export default function init(){
   const showY=y=>{
     yrs.querySelectorAll('button').forEach(b=>{const on=b.dataset.y===y;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});
     yb.setAttribute('aria-labelledby','t'+y);if(typeof showM==='function')showM(y);
+    setTimeout(()=>{noWidow(yb);noWidow(ym)});
     yb.innerHTML=W[y].map((g,gi)=>`<div class="grp"><h3>${g[0]}</h3><ul>${g[1].map((x,k)=>`<li${k>=MORE?' class="x"':''}><button type="button" data-y="${y}" data-g="${gi}" data-k="${k}"><div><b>${x[0]}</b><span>${x[1]}</span></div><i${x[2].length?'':' class="np"'}>${x[2].length?(SHOWNUM?'No.'+x[2].map((f,i)=>NUM[y+'|'+gi+'|'+k+'|'+i]).join('·'):'사진 '+x[2].length):'보기'} ›</i></button></li>`).join('')}</ul>${g[1].length>MORE?`<button type="button" class="more" aria-expanded="false">${g[0]} ${g[1].length-MORE}곳 더 보기</button>`:''}</div>`).join('');
   };
   const ym=document.getElementById('ymob');
@@ -235,6 +245,7 @@ export default function init(){
   yb.addEventListener('click',e=>{const m=e.target.closest('button.more');if(!m)return;const g=m.closest('.grp');const o=g.classList.toggle('open');m.setAttribute('aria-expanded',o);m.textContent=o?'접기':m.textContent;if(!o){showY(document.querySelector('#yrs [aria-selected=true]').dataset.y);document.getElementById('works').scrollIntoView()}});
   yrs.addEventListener('keydown',e=>{const i=years.indexOf(document.activeElement.dataset.y);if(i<0)return;let j=i;if(e.key==='ArrowRight')j=Math.min(i+1,years.length-1);else if(e.key==='ArrowLeft')j=Math.max(i-1,0);else return;e.preventDefault();showY(years[j]);document.getElementById('t'+years[j]).focus()});
   showY(years[0]);
+  noWidow(document.body);
 
   const dlg=document.getElementById('ph');
   document.getElementById('works').addEventListener('click',e=>{
