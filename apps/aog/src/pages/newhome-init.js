@@ -59,7 +59,8 @@ export default function init(){
         ['UGG 팝업','북촌',[]],
         ['보테가 베네타','성수 · 1월 28일',['bottega-26.jpg','bottega-26-2.jpg']],
         ['무신사 개러지 TAKE STAGE','홍대 · 3월 1일',['musinsa-garage.jpg']],
-        ['더 퍼스트 팬 팝업','7월 2일',['firstfan.jpg']]]],
+        ['더 퍼스트 팬 팝업','7월 2일',['firstfan.jpg']],
+        ['아리랑 소주 출시 행사','아베크 청담 · 8월 15일 · 입장 줄 안내',['arirang.jpg']]]],
       ['자동차 브랜드',[
         ['BMW','발렛 · 의전 드라이버',[]],
         ['지커 강남센터 오픈','5월 6일',['zeekr.jpg']]]],
